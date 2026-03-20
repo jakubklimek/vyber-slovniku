@@ -8,3 +8,8 @@ schema:Taxon a rdfs:Class ;
     rdfs:subClassOf schema:Thing ;
     schema:isPartOf <https://pending.schema.org> ;
     schema:source <http://bioschemas.org> .
+
+schema:AcceptAction a rdfs:Class ;
+    rdfs:label "AcceptAction" ;
+    rdfs:comment "The act of committing to/adopting an object.\\n\\nRelated actions:\\n\\n* [[RejectAction]]: The antonym of AcceptAction." ;
+    rdfs:subClassOf schema:AllocateAction .
